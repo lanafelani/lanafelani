@@ -1,87 +1,61 @@
-<!--✨ Profil GitHub de Lanafelani ✨-->
-<h1 align="center">Hey there, I'm <a href="https://github.com/lanafelani" target="_blank">Lanafelani</a> 👋</h1>
-
 <p align="center">
-  🚀 <strong>Innovating the digital world with passion, code, and creativity.</strong>  
-  <br>
-  <i>Bringing ideas to life — from AI to full-stack magic ✨</i>
-</p>
-
----
-
-### 🌸 À propos de moi
-
-👩‍💻 Développeuse passionnée qui fusionne **innovation**, **esthétique** et **technologie** pour créer des expériences numériques uniques.  
-Toujours curieuse, toujours en quête de nouveaux défis, je transforme chaque idée en une réalité créative et utile.  
-
-💡 *“La créativité, c’est l’intelligence qui s’amuse.” – Einstein*  
-
----
-
-### 🧰 Stack & Outils
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,nestjs,nodejs,mongodb,docker,tailwind,react,java,spring,ai,ts,js,pwa" />
-</p>
-
----
-
-### 🚀 Ce que je fais
-
-- 🌍 Création d’applications **Next.js / React** modernes et réactives  
-- 🤖 Intégration de l’**IA** dans des solutions web et mobiles  
-- 🧠 Développement backend robuste avec **NestJS**, **Node.js**, et **Spring Boot**  
-- 📱 Conception d’apps **PWA & React Native**  
-- ⚙️ Déploiement et conteneurisation avec **Docker**  
-
----
-
-### 🌟 Projets en avant
-
-🔹 **AI Portfolio Generator** – Un outil intelligent pour créer ton portfolio automatiquement à partir de ton code GitHub.  
-🔹 **EcoTrack App** – Suivi écoresponsable en temps réel avec Next.js + MongoDB.  
-🔹 **ChatWave** – Une app de messagerie moderne, sécurisée et animée.  
-
-*(Envie de voir plus ? → [Découvre mes repos ici](https://github.com/lanafelani?tab=repositories))*  
-
----
-
-### 📊 Mes stats GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lanafelani&show_icons=true&theme=radical" alt="Stats GitHub" height="160px"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=lanafelani&layout=compact&theme=radical" alt="Top Langs" height="160px"/>
+  <img src="./assets/header.svg" width="100%" alt="Bonjour, moi c’est Lanafelani, développeuse full-stack et IA" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=lanafelani&theme=radical&hide_border=true" alt="GitHub Streak"/>
+  <a href="https://linkedin.com/in/felaniaina-fidiarisoa"><img src="https://img.shields.io/badge/LinkedIn-Discutons-ff7eb6?style=for-the-badge&labelColor=1b0f24" alt="Me contacter sur LinkedIn" /></a>
+  <a href="https://github.com/lanafelani?tab=repositories"><img src="https://img.shields.io/badge/GitHub-Mes_projets-ffc96b?style=for-the-badge&labelColor=1b0f24" alt="Voir mes projets sur GitHub" /></a>
+  <img src="https://komarev.com/ghpvc/?username=lanafelani&label=Visites&color=ff7eb6&style=for-the-badge" alt="Nombre de visites du profil" />
 </p>
 
----
+## 🌸 À propos
 
-### 💬 Connecte-toi avec moi
+Je crée des applications web et mobiles de bout en bout, de l’interface au déploiement, avec un faible pour les projets où **le design et la logique** se répondent.
+
+```ts
+const lanafelani = {
+  interface: ["Next.js", "React", "React Native", "PWA"],
+  serveur: ["NestJS", "Node.js", "Spring Boot"],
+  livraison: "Docker",
+  enCeMoment: "j’explore l’IA créative",
+  ambiance: "lo-fi dans le casque 🎧",
+  devise: () => "Créer, apprendre et inspirer.",
+};
+```
+
+## 🚀 Projets à découvrir
 
 <p align="center">
-  <a href="https://linkedin.com/in/felaniaina-fidiarisoa" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-  <a href="https://github.com/lanafelani" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
+  <a href="https://github.com/lanafelani?tab=repositories"><img src="./assets/ai-portfolio.svg" width="255" alt="AI Portfolio Generator : crée un portfolio automatiquement à partir du code GitHub" /></a>
+  <a href="https://github.com/lanafelani?tab=repositories"><img src="./assets/ecotrack.svg" width="255" alt="EcoTrack App : suivi écoresponsable en temps réel avec Next.js et MongoDB" /></a>
+  <a href="https://github.com/lanafelani?tab=repositories"><img src="./assets/chatwave.svg" width="255" alt="ChatWave : messagerie moderne, sécurisée et animée" /></a>
 </p>
 
----
+## 🧰 Ma boîte à outils
 
-### ✨ Fun Facts
-
-- 🎨 J’adore mêler **design et logique**  
-- 🌱 J’apprends en ce moment de nouvelles techniques d’**IA créative**  
-- 🎶 Je code souvent avec de la musique lo-fi 🎧  
-- 💭 Ma devise : *Créer, apprendre, et inspirer.*
-
----
-
-⭐️ *Si tu aimes mon univers, n’hésite pas à suivre et à découvrir mes projets !*  
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lanafelani&color=ff69b4&style=flat-square" alt="Profile Views"/>
+  <img src="https://skillicons.dev/icons?i=ts,js,java,react,nextjs,tailwind,nodejs,nestjs,spring,mongodb,docker&perline=11" alt="TypeScript, JavaScript, Java, React, Next.js, Tailwind CSS, Node.js, NestJS, Spring, MongoDB et Docker" />
+</p>
+
+## 📊 Mon activité
+
+<p align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lanafelani&show_icons=true&hide_border=true&locale=fr&bg_color=1b0f24&title_color=ff7eb6&icon_color=ffc96b&text_color=ffd3e4" alt="Statistiques GitHub de Lanafelani" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lanafelani&layout=compact&hide_border=true&locale=fr&bg_color=1b0f24&title_color=ff7eb6&text_color=ffd3e4" alt="Langages les plus utilisés" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=lanafelani&locale=fr&hide_border=true&background=1b0f24&ring=ff7eb6&fire=ffc96b&currStreakNum=fff3f7&sideNums=ff7eb6&currStreakLabel=ffc96b&sideLabels=ffd3e4&dates=ffd3e4" alt="Série de contributions" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lanafelani/lanafelani/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/lanafelani/lanafelani/output/snake-light.svg" width="100%" alt="Un serpent parcourt mon graphique de contributions" />
+  </picture>
+</p>
+
+<p align="center">
+  <strong>Une idée, un projet, une question ?</strong><br />
+  <a href="https://linkedin.com/in/felaniaina-fidiarisoa">Écris-moi sur LinkedIn</a>, j’adore les nouveaux défis ✨
 </p>
