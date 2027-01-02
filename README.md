@@ -40,11 +40,6 @@ const lanafelani = {
 ## 📊 Mon activité
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=lanafelani&show_icons=true&hide_border=true&locale=fr&bg_color=1b0f24&title_color=ff7eb6&icon_color=ffc96b&text_color=ffd3e4" alt="Statistiques GitHub de Lanafelani" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lanafelani&layout=compact&hide_border=true&locale=fr&bg_color=1b0f24&title_color=ff7eb6&text_color=ffd3e4" alt="Langages les plus utilisés" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=lanafelani&locale=fr&hide_border=true&background=1b0f24&ring=ff7eb6&fire=ffc96b&currStreakNum=fff3f7&sideNums=ff7eb6&currStreakLabel=ffc96b&sideLabels=ffd3e4&dates=ffd3e4" alt="Série de contributions" />
 </p>
 
