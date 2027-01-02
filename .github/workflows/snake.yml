@@ -1,0 +1,29 @@
+name: Serpent de contributions
+
+on:
+  schedule:
+    - cron: "17 3 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+
+jobs:
+  snake:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#c2347e&color_dots=#f3e6ec,#ffc4dc,#ff9ec7,#ff7eb6,#d9488f
+            dist/snake-dark.svg?color_snake=#ffc96b&color_dots=#2a1a33,#5a1f52,#a13a7c,#ff7eb6,#ffd3e4
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
